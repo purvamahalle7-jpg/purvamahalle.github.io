@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purva Mahalle Portfolio</title>
+<style>
+body { font-family: Arial, sans-serif; background:#1e1f2f; color:#e0e0e0; margin:0; padding:0; line-height:1.6;}
+a { color: #6c63ff; text-decoration:none; }
+header { background: linear-gradient(90deg,#2b2c50,#6c63ff); color:#fff; text-align:center; padding:50px 20px;}
+header img { width:150px; height:150px; border-radius:50%; border:4px solid #fff; object-fit:cover; margin-bottom:15px; transition: transform 0.5s;}
+header img:hover { transform: scale(1.1); }
+header h1 { margin:10px 0; font-size:2.5em; }
+header p { margin:5px 0; font-size:1.1em;}
+section { max-width:900px; margin:30px auto; padding:25px; background:#2b2c50; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.5); transition: transform 0.3s, background 0.3s; }
+section:hover { transform: translateY(-5px); background: #32345a; }
+h2 { color:#6c63ff; border-bottom:2px solid #6c63ff; padding-bottom:6px; margin-bottom:15px;}
+ul { list-style:none; padding:0;}
+ul li { padding:6px 0; position:relative; transition: color 0.3s;}
+ul li::before { content:'✔'; color:#6c63ff; position:absolute; left:-20px;}
+ul li:hover { color:#ff6fcf; }
+.projects { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:15px; }
+.project-card { padding:18px; border-radius:10px; background:#3a3b60; text-align:center; transition:0.3s; }
+.project-card:hover { background:#4a4ab0; transform:scale(1.05); box-shadow:0 8px 20px rgba(0,0,0,0.7);}
+.cgpa-table { width:100%; border-collapse:collapse; margin-top:15px; color:#fff;}
+.cgpa-table th, .cgpa-table td { border:1px solid #444; padding:8px; text-align:center;}
+.cgpa-table th { background:#6c63ff; color:#fff;}
+.contact { max-width:900px; margin:50px auto 50px auto; padding:25px; background:#2b2c50; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.5);}
+.contact h3 { margin-top:20px; color:#6c63ff; }
+.contact a { display:block; margin:8px 0; color:#6c63ff; transition:0.3s; }
+.contact a:hover { color:#ff6fcf; }
+.contact form { margin-top:15px; display:flex; flex-direction:column; gap:12px;}
+.contact input, .contact textarea { padding:10px; border-radius:6px; border:none; outline:none; font-size:1em;}
+.contact input[type="submit"] { background:#6c63ff; color:#fff; cursor:pointer; transition:0.3s; border:none; }
+.contact input[type="submit"]:hover { background:#ff6fcf; }
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Fixed Profile photo -->
+  <img src="purva.jpg" alt="Profile Picture">
+  <h1>Purva Kishor Mahalle</h1>
+  <p>Nagpur, Maharashtra | 9307674335 | purvamahalle7@gmail.com</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>B.Tech 3rd-year student at Tulsiramji Gaikwad Patil College of Engineering. Passionate about programming, problem-solving, and Cyber Security.</p>
+</section>
+
+<section>
+  <h2>Programming Languages & Skills</h2>
+  <ul>
+    <li>C</li>
+    <li>C++</li>
+    <li>Python</li>
+    <li>HTML</li>
+    <li>Cyber Security Basics</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project-card">
+      <h3>C Project</h3>
+      <p>Basic programs like calculator, loops, and arrays.</p>
+    </div>
+    <div class="project-card">
+      <h3>C++ Project</h3>
+      <p>Simple projects using classes, objects, and algorithms.</p>
+    </div>
+    <div class="project-card">
+      <h3>Python Project</h3>
+      <p>Basic scripts for calculations, lists, and file handling.</p>
+    </div>
+    <div class="project-card">
+      <h3>HTML Project</h3>
+      <p>Simple webpages with HTML structure and basic styling.</p>
+    </div>
+    <div class="project-card">
+      <h3>Cyber Security Mini Project</h3>
+      <p>Basic network security and penetration testing examples.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Tools</h2>
+  <ul>
+    <li>VS Code</li>
+    <li>GitHub</li>
+    <li>Git</li>
+    <li>Excel</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Soft Skills</h2>
+  <ul>
+    <li>Time Management</li>
+    <li>Problem Solving</li>
+    <li>Team Collaboration</li>
+    <li>Communication</li>
+    <li>Leadership</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education & CGPA</h2>
+  <table class="cgpa-table">
+    <tr><th>Semester</th><th>CGPA</th></tr>
+    <tr><td>1st Sem</td><td>9.5</td></tr>
+    <tr><td>2nd Sem</td><td>9.18</td></tr>
+    <tr><td>3rd Sem</td><td>9.19</td></tr>
+    <tr><td>4th Sem</td><td>9.23</td></tr>
+    <tr><td>5th Sem</td><td>9.38</td></tr>
+    <tr><td>6th-8th Sem</td><td>Upcoming</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Strengths & Weaknesses</h2>
+  <ul>
+    <li><strong>Strengths:</strong> Self-motivated, Problem Solving</li>
+    <li><strong>Weaknesses:</strong> Overthinking sometimes</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Hobbies</h2>
+  <ul>
+    <li>Reading</li>
+    <li>Gaming</li>
+    <li>Exploring Technology</li>
+  </ul>
+</section>
+
+<!-- Get in Touch Section -->
+<section class="contact">
+  <h2>Get in Touch</h2>
+  <p>Email: purvamahalle7@gmail.com</p>
+  <p>Phone: 9307674335</p>
+  <p>Location: Nagpur, Maharashtra, India</p>
+
+  <h3>Send me a message</h3>
+  <form action="mailto:purvamahalle7@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <input type="submit" value="Send Message">
+  </form>
+</section>
+
+</body>
+</html>
